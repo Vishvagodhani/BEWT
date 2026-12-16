@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Mobile Number:
+        <input type="text" id="mobile">
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <p id="result"></p>
+
+    <script>
+        function validateForm() {
+
+            let name = document.getElementById("name").value;
+            let mobile = document.getElementById("mobile").value;
+
+           
+            let namePattern = /^[A-Za-z ]+$/;
+
+            let mobilePattern = /^[0-9]{10}$/;
+
+            if (name == "") {
+                alert("Please enter your name");
+                return false;
+            }
+            else if (!namePattern.test(name)) {
+                alert("Name should contain only letters");
+                return false;
+            }
+            else if (!mobilePattern.test(mobile)) {
+                alert("Enter valid 10 digit mobile number");
+                return false;
+            }
+            else {
+                alert("Form Submitted Successfully!");
+                return true;
+            }
+        }
+    </script>
+
+</body>
+</html>

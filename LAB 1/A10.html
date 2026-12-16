@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="H1">Hello</h1>
+    <button onClick="Change()">Change text and background</button>
+    <script>
+        function Change(){
+            let myText=document.getElementById("H1");
+            myText.innerHTML="good morning";
+            myText.style.backgroundColor="purple"
+        }
+    </script>
+</body>
+</html>
